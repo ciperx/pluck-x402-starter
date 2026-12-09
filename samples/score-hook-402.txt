@@ -1,0 +1,18 @@
+{
+  "x402Version": 2,
+  "resource": "https://plucklive.com/api/x402/score-hook?hook=Stop%20buying%20bitter%20brown%20matcha",
+  "description": "Score a 3-second TikTok Shop hook via Google Jev ($0.01 Base USDC)",
+  "accepts": {
+    "scheme": "exact",
+    "network": "eip155:8453",
+    "amount": "10000",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+    "maxTimeoutSeconds": 300,
+    "extra": {
+      "name": "USD Coin",
+      "version": "2"
+    }
+  },
+  "usd": 0.01
+}

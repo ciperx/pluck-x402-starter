@@ -1,0 +1,20 @@
+{
+  "rpc": "tools/call",
+  "httpStatus": 200,
+  "latencyMs": 280,
+  "freeRemaining": null,
+  "sessionId": null,
+  "payload": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "isError": true,
+      "content": [
+        {
+          "type": "text",
+          "text": "Could not fetch URL (HTTP 405)."
+        }
+      ]
+    }
+  }
+}

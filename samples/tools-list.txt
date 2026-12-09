@@ -1,0 +1,17 @@
+# 16 tools, http 200, 198 ms
+- extract_url_markdown: Extract clean Markdown, title, headings, price, links, and JSON-LD types from any public URL.
+- detect_store_tech_stack: Detect ecommerce platform (Shopify/WooCommerce/Webflow), payment rails, TikTok/Meta pixels, and apps on any storefront URL.
+- classify_buyer_intent: Classify a shopper comment or DM into buying intent (ready_to_buy, price_objection, shipping_question, product_doubt, spam) + urgency via Google Jev.
+- audit_seo_geo_meta: Audit any public URL for Technical SEO + AI/GEO Readiness (0-100 score, JSON-LD, OpenGraph, robots.txt AI crawlers, llms.txt, fixes).
+- verify_email: Verify any email address via RFC syntax, live DNS MX lookup, disposable/role checks, and email provider detection.
+- inspect_domain_intel: Inspect any public domain for DNS A/MX/NS, SPF/DMARC email auth, DNS provider, and live HTTPS headers.
+- inspect_github_repo: Fetch public GitHub repository stars, forks, license, topics, latest release, and README excerpt.
+- extract_reddit_thread: Extract any public Reddit thread post and top 15 comments into clean structured JSON.
+- extract_shopify_product: Extract deterministic structured title, price, currency, variants, stock, images, and facts from any public Shopify or ecommerce product URL.
+- check_tiktok_compliance: Screen a TikTok Shop or UGC script for banned medical, before/after, income, counterfeit, or fake-urgency claims via Google Jev.
+- score_tiktok_hook: Score a 3-second TikTok Shop opening hook (0-3 retention scale + verdict) via Google Jev.
+- generate_tiktok_script: Generate 3 viral opening hooks and a timed 30-second shot-by-shot TikTok Shop UGC script.
+- generate_objection_replies: Generate 5 grounded EN+FR live-host and comment buyer objection replies plus camera cue.
+- audit_product_url: Scrape any public Shopify or store URL into a TikTok Shop CRO audit, missing trust signals, 5 checkout blockers, and 3 rewritten hooks.
+- ask_product_host: Ask a Pluck AI host any shopper question grounded in verified product facts.
+- list_live_drops: List active interactive AI shopping drops on Pluck.

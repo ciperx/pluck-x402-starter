@@ -1,0 +1,19 @@
+{
+  "rpc": "tools/call",
+  "httpStatus": 200,
+  "latencyMs": 228,
+  "freeRemaining": null,
+  "sessionId": null,
+  "payload": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"email\":\"hello@shopify.com\",\"validSyntax\":true,\"deliverableLikely\":true,\"domain\":\"shopify.com\",\"mxFound\":true,\"nullMx\":false,\"mxRecords\":[\"aspmx.l.google.com\",\"alt1.aspmx.l.google.com\",\"alt2.aspmx.l.google.com\",\"alt4.aspmx.l.google.com\",\"alt3.aspmx.l.google.com\"],\"disposable\":false,\"freeProvider\":false,\"roleAccount\":true,\"emailProvider\":\"Google Workspace\",\"score\":90,\"verdict\":\"deliverable_role\",\"latencyMs\":3,\"x402Endpoint\":\"https://plucklive.com/api/x402/email-verify\"}"
+        }
+      ]
+    }
+  }
+}
