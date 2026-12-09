@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pluck vs Arcads &amp; Creatify: an honest Shopify / TikTok Shop seller test</title>
+<style>
+:root{--fg:#12141a;--muted:#5b6472;--line:#e6e9ef;--accent:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;background:#fbfbfd;color:var(--fg);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 22px 96px}
+h1{font-size:2.05rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 .4rem}
+h2{font-size:1.28rem;margin:2.2rem 0 .6rem;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:.95rem;margin-bottom:2rem}
+a{color:var(--accent)}
+figure{margin:1.6rem 0}
+img{width:100%;border:1px solid var(--line);border-radius:10px;display:block}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:.5rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1rem 0}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+code{background:#f1f3f8;padding:.12em .38em;border-radius:5px;font-size:.9em}
+blockquote{margin:1.4rem 0;padding:.9rem 1.1rem;border-left:3px solid var(--accent);background:#f4f8f7;border-radius:0 8px 8px 0}
+.note{font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);margin-top:2.6rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Pluck vs Arcads &amp; Creatify: what a Shopify seller actually gets for $5 once</h1>
+<p class="sub">First-hand test on 9 December 2026 — hook scoring, a live 9:16 AI host, the x402 API and the real price sheet. No affiliate link, no free upgrade asked.</p>
+
+<p>Static AI-UGC tools sit at $39–$110/month. Pluck’s pitch is different: a $5 one-time “Single Drop Pro” unlock, a free hook scorer, and a live 24/7 AI product host that answers buyer questions from your real Shopify specs. I ran it on a live storefront to find out where the $5 actually wins and where the monthly tools still do.</p>
+
+<h2>1. The hook scorer: real numbers, in 250ms</h2>
+<p>The free tool at <a href="https://plucklive.com/tools/tiktok-hook-scorer">plucklive.com/tools/tiktok-hook-scorer</a> scores a 3-second TikTok Shop opening line with a Google JEV model (<code>gemini-decision-1</code>), no login. I scored three real hooks from seller categories:</p>
+<table>
+<tr><th>Product</th><th>Hook</th><th>Score</th><th>Verdict</th></tr>
+<tr><td>Ceramic hair straightener</td><td>“I quit my $200 salon for this $24 straightener and my hair has never looked better”</td><td>2.37 / 3</td><td>viral</td></tr>
+<tr><td>Vitamin C serum</td><td>“Dermatologists won’t say this but your vitamin C serum is already dead”</td><td>2.18 / 3</td><td>strong</td></tr>
+<tr><td>Portable neck fan</td><td>“I wore the $19 neck fan everyone calls a scam for 30 days straight, here is what nobody tells you”</td><td>2.40 / 3</td><td>viral</td></tr>
+</table>
+<figure>
+<img src="hook-scorer.png" alt="Pluck hook scorer showing VIRAL 2.36/3 for a ceramic hair straightener hook">
+<figcaption>Live result at 17:50 UTC on 9 Dec 2026 — VIRAL (2.36/3), engine gemini-decision-1, 184 ms.</figcaption>
+</figure>
+<p><strong>Honest rough edge:</strong> the same hook scored <strong>2.37</strong> through the API and <strong>2.36</strong> in the UI, and the latency I saw ranged from 184 ms to 426 ms — so the “250 ms” line is a median, not a guarantee. Treat the number as a directional signal between two drafts, not a leaderboard you can A/B to three decimal places.</p>
+<p>What it does well: it separates “curiosity + specific number + risk” hooks from flat product claims instantly, which is exactly the decision a seller makes before recording. Cheapest useful version of that feedback I have seen without a subscription.</p>
+
+<h2>2. The live 9:16 AI host: grounded answers, one language bug</h2>
+<p>On <a href="https://plucklive.com">plucklive.com</a> I opened the demo storefront (a sample Shopify store, KOTO TEA HOUSE) and asked the 9:16 host a buyer objection: <em>“Caffeine vs espresso?”</em></p>
+<figure>
+<img src="live-host.png" alt="Pluck live 9:16 AI host answering a caffeine objection with a grounded spec sheet">
+<figcaption>Live session log: 1 turn, 765 ms LLM / 874 ms total, answer grounded in the store’s spec sheet.</figcaption>
+</figure>
+<p>The answer was genuinely grounded in the product data — “~65 mg per 2 g serving paired with natural L-theanine for calm focus”, plus the shipping line fetched from the same spec sheet (“ships within 24h from US &amp; EU hubs; free over $50”). That is the part the monthly avatar tools do not do: they generate a <em>video</em>, they do not answer an objection at 2 a.m. from your Shopify JSON.</p>
+<blockquote><strong>The bug I hit:</strong> on an English storefront, the host answered in French — “Une portion de 2 g contient environ 65 milligrammes de caféine…”. Content was correct, language was wrong. A store serving multiple regions will want an explicit language lock before this goes live in front of paying traffic.</blockquote>
+
+<h2>3. Pricing, as it is on the page today</h2>
+<table>
+<tr><th>Plan</th><th>Price</th><th>What you get</th></tr>
+<tr><td>Free</td><td>$0</td><td>2 live AI hosts, 25 voice answers/month, 9:16 MP4 with Pluck tag</td></tr>
+<tr><td>Single Drop Pro</td><td>$5 once</td><td>Clean watermark-free 9:16 MP4, <code>x-pluck-key</code> for all 16 API/MCP endpoints, 100 voice replies, badge removed</td></tr>
+<tr><td>Creator Pack</td><td>$19 once</td><td>Up to 8 hosts, clean exports, 300 voice answers</td></tr>
+<tr><td>Starter</td><td>$29/mo</td><td>15 hosts, 1,500 answers, unlimited exports, white-label embed</td></tr>
+<tr><td>Growth</td><td>$99/mo</td><td>Multi-SKU catalogue tier</td></tr>
+</table>
+<p>The structural difference vs Arcads/Creatify/HeyGen ($39–$110/mo) is that you can pay $5 for one SKU and walk away. If you sell three products a year, that is the whole cost.</p>
+
+<h2>4. The API: 16 paid endpoints behind a real x402 challenge</h2>
+<p>Every data endpoint returns a live 402 before payment, and the terms are legible from <code>curl -i</code>. Verified on 9 Dec 2026:</p>
+<pre><code>curl -i https://plucklive.com/api/x402/domain-intel?domain=plucklive.com
+# HTTP/2 402 → amount 2000 atomic USDC units ($0.002) on eip155:8453,
+# payTo 0xF6e316…, facilitator payai, x402 v2</code></pre>
+<p>The free <code>/api/v1/*</code> preview mirrors (5 calls/day) are what most sellers will use: URL-to-Markdown, domain intel, GitHub repo summary, SEO meta audit, email verify, hook scoring. I pulled real JSON from five of them today to build the samples in <a href="https://github.com/ciperx/pluck-x402-starter">github.com/ciperx/pluck-x402-starter</a>. An official MCP server at <code>https://plucklive.com/api/mcp</code> drops the same tools straight into an agent session.</p>
+
+<h2>Where each tool still wins</h2>
+<table>
+<tr><th>Need</th><th>Winner</th></tr>
+<tr><td>20 ad variants across 5 avatars, same brand voice, batch export</td><td>Arcads / Creatify — Pluck has no multi-avatar storyboard mode</td></tr>
+<tr><td>4K b-roll, lip-sync to a scripted VO, editor timeline</td><td>HeyGen — Pluck’s 9:16 drops are single-product, single-host</td></tr>
+<tr><td>24/7 buyer Q&amp;A grounded in live Shopify specs</td><td>Pluck</td></tr>
+<tr><td>Pre-recording hook validation</td><td>Pluck (free)</td></tr>
+<tr><td>One SKU, no subscription, pay once</td><td>Pluck ($5)</td></tr>
+</table>
+
+<h2>Two things I would fix first</h2>
+<ol>
+<li><strong>Language lock per storefront.</strong> The French answer on an English demo is the single most damaging bug for a merchant demoing this to a client.</li>
+<li><strong>Server-rendered pricing and docs.</strong> The site is a client-rendered SPA: <code>curl https://plucklive.com/pricing</code> returns an empty shell, so agents and SEO crawlers see nothing. The API is beautifully agent-first; the marketing pages are not.</li>
+</ol>
+
+<p class="note">Created for a Pluck Taskmarket bounty. Tested live on 9 December 2026: hook scorer (3 hooks, scores above), demo 9:16 host (1 voice turn, 874 ms), pricing page, and the x402 402 challenge for <code>/api/x402/domain-intel</code>. Screenshots are my own captures.</p>
+</main>
+</body>
+</html>
